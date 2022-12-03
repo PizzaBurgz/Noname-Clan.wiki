@@ -44,3 +44,6 @@ Here are the teams:
 * ⭐ PizzaBurgz
 * Dabee
 * Yeast (Flour)
+
+# Mini Heist Wars
+Mini Heist Wars are mini-wars involving a no-cooldown version of the steal command. This happens when two players with roughly the same amount of credits steal from eachother repeatedly.
