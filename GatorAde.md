@@ -1,3 +1,4 @@
+# About
 GatorAde#2130 is a Discord bot made by PizzaBurgz hosted on [Autocode](https://autocode.com/Autocode) made specifically to help automate the No Name Clan Discord Server.
 
 GatorAde is named after CrocoCrunch, a long-time old user in No Name Clan. GatorAde's ask and reply feature was inspired by how CrocoCrunch talks most of the time.
