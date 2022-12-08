@@ -8,3 +8,4 @@
     * [Holy Ottoman Empire](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-Holy-Ottoman-Empire)
     * [The L.A.W.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-The-L.A.W.)
   * [Villages](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages)
+    * [Noname Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Noname-Village)
