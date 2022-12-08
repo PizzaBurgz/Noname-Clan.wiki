@@ -1,1 +1,1 @@
-The Nonamian Credit System or NCS is a digital currency used in No Name Clan.
+The Nonamian Credit System or NCS is a digital currency used in No Name Clan managed by [GatorAde](https://github.com/PizzaBurgz/Noname-Clan/wiki/GatorAde)
