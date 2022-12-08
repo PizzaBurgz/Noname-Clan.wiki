@@ -6,3 +6,4 @@
 * [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP)
   * [Groups](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups)
     * [Holy Ottoman Empire](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-Holy-Ottoman-Empire)
+    * [The L.A.W.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-The-L.A.W.)
