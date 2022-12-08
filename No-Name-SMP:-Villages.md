@@ -1,4 +1,4 @@
 # About
-Villages are locations wherein group of players come together and have their bases built there together with other people.
+Villages are locations wherein players build their bases.
 
 See the sidebar for a list of existing documented Villages.
