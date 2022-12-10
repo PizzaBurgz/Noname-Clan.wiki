@@ -16,5 +16,6 @@
 * Kaikk_
 * Bread
 ## Involved Player(s)
-* ⭐ EPIC
-* Dufu_
+* ⭐ L.O.L.
+  * ⭐ EPIC
+  * Dufu_
