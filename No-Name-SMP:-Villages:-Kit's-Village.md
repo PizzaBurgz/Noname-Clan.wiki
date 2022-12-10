@@ -4,6 +4,7 @@ Kit's Village is a village in [No Name SMP](https://github.com/PizzaBurgz/Noname
 Kit's Village is the starting grounds of the [Holy Ottoman Empire](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-Holy-Ottoman-Empire).
 ## Known Residents (Minecraft Usernames)
 * ⭐ KitThaFox11
+* Creepertextur
 * Menlovr
 * SireZesiphyr
 * mayoruu
