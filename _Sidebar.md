@@ -1,4 +1,3 @@
-# Logged Pages
 * [Home](https://github.com/PizzaBurgz/Noname-Clan/wiki)
 ## No Name Clan: The Discord Server
 * [GatorAde](https://github.com/PizzaBurgz/Noname-Clan/wiki/GatorAde)
