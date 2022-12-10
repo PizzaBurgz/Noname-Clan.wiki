@@ -7,7 +7,6 @@
   * Pets dead
 ## Location(s)
 * ⭐ Noname Village
-* Great Noname Savanna
 * Musk Reef (Bread's Island)
 ## Base Victims(s)
 * ⭐ rend0nut
