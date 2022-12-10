@@ -1,6 +1,6 @@
-# Welcome to the Noname wiki!
+# Welcome to the No Name wiki!
 
-Document topics here related to the Noname Clan.
+Document topics here related to No Name.
 
 ## How to edit and add new pages
 
