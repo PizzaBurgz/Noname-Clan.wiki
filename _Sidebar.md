@@ -1,9 +1,10 @@
+## Home
 * [Home](https://github.com/PizzaBurgz/Noname-Clan/wiki)
-## No Name Clan: The Discord Server
+## No Name Clan
 * [GatorAde](https://github.com/PizzaBurgz/Noname-Clan/wiki/GatorAde)
   * [Nonamian Credit System](https://github.com/PizzaBurgz/Noname-Clan/wiki/GatorAde:-Nonamian-Credit-System)
     * [The Heist Wars](https://github.com/PizzaBurgz/Noname-Clan/wiki/GatorAde:-Nonamian-Credit-System:-The-Heist-Wars)
-## No Name SMP: The Minecraft Server
+## No Name SMP
 * [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP)
   * [Groups](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups)
     * [Holy Ottoman Empire](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-Holy-Ottoman-Empire)
