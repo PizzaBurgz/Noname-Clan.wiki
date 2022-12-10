@@ -5,7 +5,7 @@
   * Minor small noticeable damage that is easy to repair
 ## Location(s)
 * ⭐ Musk Reef (Bread's Island)
-## Location Manager(s)
+## Base Victim(s)
 * ⭐ Bread
 ## Involved Player(s)
 * ⭐ KitThaFox11
