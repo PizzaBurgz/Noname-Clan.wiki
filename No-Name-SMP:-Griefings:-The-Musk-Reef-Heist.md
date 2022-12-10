@@ -1,5 +1,5 @@
 # The Musk Reef Heist
-* Date: `~Dec. 12, 2022`
+* Date: `~Dec. 02, 2022`
 * Griefing Class: `D`
   * Some minor noticeable but easy to fix damage
   * Stolen property
