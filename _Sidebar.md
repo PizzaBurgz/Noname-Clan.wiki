@@ -11,5 +11,5 @@
   * [Villages](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages)
     * [Noname Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Noname-Village)
   * [Griefings](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings)
-    * [The Musk Reef Heist](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-The-Musk-Heist)
+    * [The Musk Reef Heist](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-The-Musk-Reef-Heist)
     * [Great Noname Grief](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-Great-Noname-Grief)
