@@ -4,7 +4,7 @@
   * Stolen property
   * Minor small noticeable damage that is easy to repair
 ## Location(s)
-* ⭐ Musk Reef
+* ⭐ Musk Reef (Bread's Island)
 ## Location Manager(s)
 * ⭐ Bread
 ## Involved Player(s)
