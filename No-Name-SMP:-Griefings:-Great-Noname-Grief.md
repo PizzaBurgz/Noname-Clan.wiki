@@ -1,10 +1,10 @@
 # Great Noname Grief
 * Date: `Dec. 10, 2022`
 * Griefing Class: `A`
-  * Multiple bases destroyed
-  * Irreparable complete damage that will take time to recover
   * Stolen property
   * Pets dead
+  * Titanic irreparable destruction that will take a long time to recover
+  * Ban is guaranteed
 ## Location(s)
 * ⭐ Noname Village
 * Musk Reef (Bread's Island)
