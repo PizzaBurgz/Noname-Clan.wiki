@@ -1,6 +1,6 @@
 # Great Noname Grief
 * Date: `Dec. 10, 2022`
-* Griefing Class: `A`
+* Griefing Class: `A+`
   * Stolen property
   * Pets dead
   * Titanic irreparable destruction that will take a long time to recover
