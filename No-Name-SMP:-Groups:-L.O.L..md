@@ -1,7 +1,7 @@
 # L.O.L.
-The L.O.L. is a secretive griefing group existing in [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP).
+The L.O.L. or Lots of Loot is a secretive war group existing in [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP).
 
-The goal of L.O.L. and what it stands for is currently unknown.
+The goal of L.O.L. is to wage war to make the Minecraft Server alive again.
 ## Known Members (Minecraft Usernames)
-* ⭐ EPIC
-* Dufu_
+* ⭐ Dufu_
+* EPIC
