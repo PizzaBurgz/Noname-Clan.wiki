@@ -14,18 +14,17 @@ These events usually end up with a war or a straight up **ban** if the scale of 
 ### Griefing Class B
 * Stolen property
 * Big scale of damage done that will be time consuming to repair
-* Probability of a BAN is high
 ### Griefing Class A
 * Stolen property
 * Pets dead
 * Titanic irreparable destruction that will take a long time to recover
-* Ban is guaranteed
 ### Griefing Class S
 * Complete destruction of one's property in which there will be no evidence of it left around as if it didn't exist at all
-* Ban is guaranteed
 ## Griefing Class Suffixes
 ### Griefing Class +
 * Multiple bases are involved
 ### Griefing Class *
 * Result of an ongoing war/battle
 * May void ban guarantee
+## About Bans
+Bans are guaranteed if the victims are more than 20% of the total player base.
