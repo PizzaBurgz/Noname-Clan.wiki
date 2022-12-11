@@ -17,5 +17,5 @@
 * Bread
 ## Involved Player(s)
 * ⭐ [L.O.L.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-L.O.L.)
-  * ⭐ EPIC
-  * Dufu_
+  * ⭐ Dufu_
+  * EPIC
