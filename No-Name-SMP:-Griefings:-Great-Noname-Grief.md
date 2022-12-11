@@ -1,4 +1,6 @@
 # Great Noname Grief
+![image](https://user-images.githubusercontent.com/95842176/206884151-038f2403-7ead-4799-a32f-03c7eb89b6fd.png)
+
 * Date: `Dec. 10, 2022`
 * Griefing Class: `A+`
   * Stolen property
