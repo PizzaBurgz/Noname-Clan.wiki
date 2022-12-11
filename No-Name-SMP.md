@@ -1,8 +1,9 @@
-# About
-The No Name SMP _(aka. No Name, Noname, No na me)_ is a [Minecraft](https://en.wikipedia.org/wiki/Minecraft) Server operated by PizzaBurgz and rend0nut hosted on [Aternos](https://aternos.org) with both a survival and creative experience. As of 08/12/2022, there are about 20+ players currently whitelisted.
+# No Name SMP
+The No Name SMP _(aka. No Name, Noname, No na me)_ is a [Minecraft](https://en.wikipedia.org/wiki/Minecraft) Java Edition Private Server operated by PizzaBurgz and rend0nut hosted on [Aternos](https://aternos.org) with both a survival and creative experience. As of 08/12/2022, there are about 20+ players currently whitelisted.
 
-# Info
-* Server IP Adress: `NONAMECLAN.aternos.me:17537`
+## General Info
+* Minecraft Server IP Adress: `NONAMECLAN.aternos.me:17537`
 * Current Version: `1.19.2`
 * Survival World Seed: `-7782769035403310805`
 * Survival World Type: `Large Biomes`
+* [Click here for more information](https://discord.com/channels/1005667501885104198/1049260582810951730/1049264099026018334)
