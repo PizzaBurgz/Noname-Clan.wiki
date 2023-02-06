@@ -11,6 +11,7 @@
     * [II: The L.A.W.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-The-L.A.W.)
     * [II: L.O.L.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-L.O.L.)
   * [Villages](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages)
+    * [I: Cheat House](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Cheat-House)
     * [II: Noname Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Noname-Village)
     * [II: Kit's Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Kit's-Village)
   * [Griefings](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings)
