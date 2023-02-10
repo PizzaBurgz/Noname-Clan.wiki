@@ -4,10 +4,12 @@ Cheat House is a Generation I "village" (not a village, but more of a big house,
 Cheat House didn't really have a name and was just a regular house on a swamp by the mountain side, however, it was used as a central base of resource.
 It was given the name "Cheat House" because it was the only base on the abusive-cheat era of No Name SMP.
 All known whitelisted members of Generation I during this time live in this collection of bases.
-No known footage or screenshot featuring this "village" exists as of right now.
 ## Known Residents (Minecraft Usernames)
 * ⭐ PizzaBurgz
 * ⭐ DisNameWasTaken (rend0nut)
 * zimuruski
 * Bread
 * KitThaFox11
+## Screenshots
+![image](https://user-images.githubusercontent.com/95842176/218083195-4098a5e1-2535-4bed-ac50-b6e65adde3e6.png)
+![image](https://user-images.githubusercontent.com/95842176/218083238-0e9a9d91-b3a6-457a-8e4c-e5e398fd9cd9.png)
