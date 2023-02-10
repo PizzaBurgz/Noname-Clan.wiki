@@ -13,3 +13,6 @@ All known whitelisted members of Generation I during this time live in this coll
 ## Screenshots
 ![image](https://user-images.githubusercontent.com/95842176/218083195-4098a5e1-2535-4bed-ac50-b6e65adde3e6.png)
 ![image](https://user-images.githubusercontent.com/95842176/218083238-0e9a9d91-b3a6-457a-8e4c-e5e398fd9cd9.png)
+![image](https://user-images.githubusercontent.com/95842176/218083354-8649b25f-4018-4401-a52a-14a423254bc9.png)
+![image](https://user-images.githubusercontent.com/95842176/218083386-813a6dd3-14ba-4ce6-9198-98d6d3b77af5.png)
+![image](https://user-images.githubusercontent.com/95842176/218083419-55501e86-8306-4ad2-b761-0c90368bb74a.png)
