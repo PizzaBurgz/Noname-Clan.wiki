@@ -10,6 +10,7 @@
     * [II: Holy Ottoman Empire](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-Holy-Ottoman-Empire)
     * [II: The L.A.W.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-The-L.A.W.)
     * [II: L.O.L.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-L.O.L.)
+    * [III: Republic of Pro's](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-Republic-of-Pro's)
   * [Villages](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages)
     * [I: Cheat House](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Cheat-House)
     * [II: Noname Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Noname-Village)
