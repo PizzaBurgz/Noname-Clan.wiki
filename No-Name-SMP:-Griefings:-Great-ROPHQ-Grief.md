@@ -1,5 +1,6 @@
 # Great Noname Grief
-![image](https://user-images.githubusercontent.com/95842176/206884151-038f2403-7ead-4799-a32f-03c7eb89b6fd.png)
+![2023-02-16_19 25 06](https://user-images.githubusercontent.com/95842176/219545357-5d4a0a09-1312-4e8d-a1f5-aac2e79a031c.png)
+![2023-02-16_19 25 27](https://user-images.githubusercontent.com/95842176/219545398-d3c731d5-4bb6-4d50-88c6-e6ff64d46c92.png)
 
 * Date: `Feb. 15, 2022` to `Feb. 16, 2022`
 * Griefing Class: `A`
