@@ -1,8 +1,13 @@
-This village was made after the disaster in ROPHQ with Menlour going north to the "promise land" while Creepertextur going south with TheGamingBeaver eventually finding villages and ruin nether portals and finally in the snow biome as Creeper and Beaver found a village and settled there to be the new "promised land". There are the known citizens
+# ROP Headquarters
+Village Status: `Normal`
 
-Citizens:
+ROP Headquarters is a Generation III starter village in [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP) founded by Creepertextur and TheGamingBeaver.
 
--Creepertextur
--Kit
--Pizzaburgs
--Sire
+This village was founded after the Great ROPHQ Grief. All residents of ROPHQ evacuated. Menlovr went north in search of the "Promised Land" while Creepertextur and GamingBeaver went south. The duo eventually found this village and settled.
+
+## Known Residents (Minecraft Usernames)
+* ⭐ Creepertextur
+* ⭐ TheGameBeaver
+* Envixity01
+* SireZesiphyr
+* PizzaBurgz
