@@ -1,7 +1,7 @@
 # ROP Headquarters
 Village Status: `Ruins`
 
-ROP Headquarters is a Generation III starter village in [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP) managed by the ROP (Republic of Pro's).
+ROP Headquarters is a Generation III starter village in [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP) managed by the [ROP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-ROP) (Republic of Pro's).
 
 ROP Headquarters is the first village of Generation III.
 ## Known Residents (Minecraft Usernames)
