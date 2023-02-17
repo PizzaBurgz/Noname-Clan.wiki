@@ -1,4 +1,6 @@
 # Cheat House
+Village Status: `Lost`
+
 Cheat House is a Generation I "village" (not a village, but more of a big house, lots of people live in here though.) in [TKOS MS](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP) (The Kingdom of Stars Minecraft Server, now known as No Name SMP.) with PizzaBurgz and DisNameWasTaken (now known as rend0nut) as the founders.
 
 Cheat House didn't really have a name and was just a regular house on a swamp by the mountain side, however, it was used as a central base of resource.
