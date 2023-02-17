@@ -7,7 +7,8 @@ This village was founded after the Great ROPHQ Grief. All residents of ROPHQ eva
 
 ## Known Residents (Minecraft Usernames)
 * ⭐ Creepertextur
-* ⭐ TheGameBeaver
+* ⭐ AGamingBeaver
+
 * Envixity01
 * SireZesiphyr
 * PizzaBurgz
