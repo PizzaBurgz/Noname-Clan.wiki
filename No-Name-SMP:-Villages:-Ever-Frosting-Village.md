@@ -1,14 +1,13 @@
-# ROP Headquarters
+# Ever Frosting Village
 Village Status: `Normal`
 
 ROP Headquarters is a Generation III starter village in [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP) founded by Creepertextur and AGamingBeaver.
 
-This village was founded after the Great ROPHQ Grief. All residents of ROPHQ evacuated. Menlovr went north in search of the "Promised Land" while Creepertextur and GamingBeaver went south. The duo eventually found this village and settled.
+This village was founded after the Great ROPHQ Grief. All residents of ROPHQ evacuated. Menlovr went north in search of the "Promised Land" while Creepertextur and GamingBeaver went south. The duo eventually found Ever Frosting Village and eventually settled.
 
 ## Known Residents (Minecraft Usernames)
 * ⭐ Creepertextur
 * ⭐ AGamingBeaver
-
 * Envixity01
 * SireZesiphyr
 * PizzaBurgz
