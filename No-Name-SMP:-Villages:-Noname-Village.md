@@ -23,3 +23,4 @@ Noname Village was the **largest** and **most populated** village in the Minecra
 ![2022-07-04_18 16 45](https://user-images.githubusercontent.com/95842176/219829045-e979acf2-3e58-4e7f-af92-5aece09ba2f1.png)
 ![2022-08-11_16 37 44](https://user-images.githubusercontent.com/95842176/219829060-d8a635ef-89c6-4456-bdc3-3c54c203ca3f.png)
 ![2022-08-20_10 57 26](https://user-images.githubusercontent.com/95842176/219829073-f9bb2055-14bc-40c1-971a-97d2188479a2.png)
+![2022-11-05_11 31 55](https://user-images.githubusercontent.com/95842176/219829159-dd00c995-9d2f-49b0-83f6-1d545b58216f.png)
