@@ -16,6 +16,7 @@
     * [II: Noname Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Noname-Village)
     * [II: Kit's Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Kit's-Village)
     * [III: ROP Headquarters](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-ROP-Headquarters)
+    * [III: Ever Frosting Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Ever-Frosting-Village)
   * [Griefings](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings)
     * [II: The Musk Reef Heist](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-The-Musk-Reef-Heist)
     * [II: Great Noname Grief](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-Great-Noname-Grief)
