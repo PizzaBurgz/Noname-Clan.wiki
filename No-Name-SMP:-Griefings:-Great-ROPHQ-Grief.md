@@ -15,7 +15,7 @@ This griefing caused the **Great Isolation**.
 * ⭐ Menlovr
 * ⭐ Creepertextur
 * PizzaBurgz
-* CrocoCrunch
+* Chris_CJ
 * Envixity01
 * Bread
 ## Involved Player(s)
