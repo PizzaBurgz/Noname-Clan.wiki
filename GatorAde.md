@@ -3,6 +3,8 @@ GatorAde#2130 is a Discord bot made by PizzaBurgz hosted on [Autocode](https://a
 
 GatorAde is named after CrocoCrunch, a long-time old user in No Name Clan. GatorAde's ask and reply feature was inspired by how CrocoCrunch talks most of the time.
 
+GatorAde's TALK feature can't replicate CrocoCrunch that well :(
+
 _GatorAde's Discord Profile:_
 
 ![image](https://user-images.githubusercontent.com/95842176/206436371-e4bc6c18-9891-442c-933d-8036c95fbc19.png)
