@@ -1,5 +1,5 @@
 # Kit's Village
-Village Status: `Normal`
+Village Status: `Abandoned`
 
 Kit's Village is a Generation II village in [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP) with KitThaFox11 as the mayor and founder.
 
