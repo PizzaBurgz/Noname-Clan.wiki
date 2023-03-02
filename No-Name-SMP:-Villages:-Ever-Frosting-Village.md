@@ -1,5 +1,5 @@
 # Ever Frosting Village
-Village Status: `Normal`
+Village Status: `Abandoned`
 
 Ever Frosting Village (aka. "New Promised Land", "South Promised Land") is a Generation III starter village in [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP) founded by Creepertextur and AGamingBeaver.
 
