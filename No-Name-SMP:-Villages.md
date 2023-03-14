@@ -10,3 +10,5 @@ See the sidebar for a list of existing documented Villages.
     * Village is somewhat griefed.
 * `Lost`
     * Village is nowhere to be found.
+* `Abandoned`
+    * Village is left alone possibly forever.
