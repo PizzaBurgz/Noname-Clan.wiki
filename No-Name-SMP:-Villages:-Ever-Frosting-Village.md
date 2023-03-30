@@ -7,6 +7,8 @@ Ever Frosting Village (aka. "New Promised Land", "South Promised Land") is a Gen
 
 This village was founded after the [Great ROPHQ Grief](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-Great-ROPHQ-Grief). All residents of ROPHQ evacuated. Menlovr went north in search of the "Promised Land" while Creepertextur and GamingBeaver went south. The duo eventually found Ever Frosting Village and eventually settled.
 
+![2023-02-17_11 42 59](https://user-images.githubusercontent.com/95842176/228756473-d7f4df30-c4f2-401b-90f3-9084a1796b3c.png)
+
 ## Known Residents (Minecraft Usernames)
 * ⭐ Creepertextur
 * ⭐ AGamingBeaver
