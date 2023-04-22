@@ -11,7 +11,7 @@ The No Name SMP _(aka. No Name, Noname, TKOS MS)_ is a [Minecraft](https://en.wi
     * By the end, there has been 23 known whitelisted people
     * Started on around July 25, 2022
 * Generation III
-    * Not yet started...
+    * Started on ~January 2023
 
 ## General Info
 * Minecraft Server IP Adress: `NONAMECLAN.aternos.me:17537`
