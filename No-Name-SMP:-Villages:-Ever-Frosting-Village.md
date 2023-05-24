@@ -9,11 +9,15 @@ Ever Frosting Village (aka. "New Promised Land", "Southern Promised Land") is a 
 
 This village was founded after the [Great ROPHQ Grief](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-Great-ROPHQ-Grief). All residents of ROPHQ evacuated. Menlovr went north in search of the ["Northern Promised Land"](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-No-Name's-Grace) while Creepertextur and GamingBeaver went south. The duo eventually found Ever Frosting Village and eventually settled.
 
-![2023-02-17_11 42 59](https://user-images.githubusercontent.com/95842176/228756473-d7f4df30-c4f2-401b-90f3-9084a1796b3c.png)
-
 ## Known Residents (Minecraft Usernames)
 * ⭐ Creepertextur
 * ⭐ AGamingBeaver
 * Envixity01
 * SireZesiphyr
 * PizzaBurgz
+
+## Location
+![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/37bc3ac1-c37c-4bf0-aec9-8d7a7188ccba)
+
+## Screenshots
+![2023-02-17_11 42 59](https://user-images.githubusercontent.com/95842176/228756473-d7f4df30-c4f2-401b-90f3-9084a1796b3c.png)
