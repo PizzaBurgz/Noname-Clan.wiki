@@ -7,8 +7,8 @@ No Name's Grace was founded by Menlovr, shortly after the [Great ROPHQ Grief](ht
 Even more members moved in this village after [Ever Frosting Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Ever-Frosting-Village) was abandoned because of a coordinate leak.
 
 ## Known Residents (Minecraft Usernames)
-* ⭐ Menlovr (Formerly)
-* ⭐ Envixity01 (Self-Declared, Current)
+* ⭐ Menlovr (Formerly a resident)
+* ⭐ PizzaBurgz (Appointed by Menlovr, Current)
+* Envixity01
 * Creepertextur
 * SireZesiphyr
-* PizzaBurgz
