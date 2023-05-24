@@ -32,3 +32,5 @@
     * [III: The Great Isolation](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Events:-The-Great-Isolation)
   * Regions
     * [II: Betasavannaia](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Betasavannaia)
+    * [III: Gammaplainia](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Gammaplainia)
+    * [III: Everfroster Peninsula](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Everfroster-Peninsula)
