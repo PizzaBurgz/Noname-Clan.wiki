@@ -1,5 +1,6 @@
 # No Name's Grace
 This village is under the rule of [The Reborn Grace of No Name](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-The-Reborn-Grace-of-No-Name)
+
 Village Status: `Normal`
 
 No Name's Grace (not to be confused with No Name Village, aka. "Northern Promised Land") is a Generation III starter village in [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP) founded by Menlovr.
