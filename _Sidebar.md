@@ -30,3 +30,5 @@
   * Events
     * [II: HHS1](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Events:-Head-Hunt-Season-I)
     * [III: The Great Isolation](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Events:-The-Great-Isolation)
+  * Regions
+    * [II: Betasavannaia](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Betasavannaia)
