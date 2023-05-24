@@ -1,0 +1,4 @@
+# Sub-Betasavannaian Great Lake
+![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/770f4f79-9fd8-4bb2-8cf3-10d338d63920)
+
+The Sub-Betasavannaian Great Lake is located southwest of Betasavannaia. Its coasts are the most explored out of any region.
