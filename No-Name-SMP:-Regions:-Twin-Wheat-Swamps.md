@@ -6,3 +6,5 @@
 The Twin Wheat Swamps are named after Bread, the first person who reached the twin swamps.
 
 It is seperated from Betasavannaia for 2000+ blocks and used to have a very inefficient means of travel.
+
+It is the nearest swamp and mangrove-swamp biome to Point Beta.
