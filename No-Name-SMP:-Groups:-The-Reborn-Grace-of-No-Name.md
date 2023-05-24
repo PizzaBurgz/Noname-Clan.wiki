@@ -10,5 +10,4 @@ This group is a reformed version of [The ROP](https://github.com/PizzaBurgz/Nona
 * ⭐ Menlovr
 * PizzaBurgz
 * Envixity01
-* PizzaBurgz
 * SireZesiphyr
