@@ -35,5 +35,6 @@
     * [II: Betasavannaia](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Betasavannaia)
     * [II: Sub-Betasavannaian Great Lake](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Sub-Betasavannaian-Great-Lake)
     * [II: Goatese Mountain Range](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Goatese-Mountain-Range)
+    * [II: Twin Wheat Swamps](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Twin-Wheat-Swamps)
     * [III: Gammaplainia](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Gammaplainia)
     * [III: Everfroster Peninsula](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Everfroster-Peninsula)
