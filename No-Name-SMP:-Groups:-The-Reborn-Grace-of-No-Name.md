@@ -3,8 +3,8 @@ The Reborn Grace of No Name (aka. "TRGoNN", "The Reborn Clan", "The Rewritten Gr
 This group is a reformed version of [The ROP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-Republic-of-Pro's) after the [Great ROPHQ Grief](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-Great-ROPHQ-Grief).
 
 ## Known Villages
-* Ever Frosting Village
-* No Name's Grace
+* [Ever Frosting Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Ever-Frosting-Village)
+* [No Name's Grace](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-No-Name's-Grace)
 
 ## Known Members (Minecraft Usernames)
 * ⭐ Menlovr
