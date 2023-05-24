@@ -8,7 +8,7 @@
   * Pets dead
   * Titanic irreparable destruction that will take a long time to recover
 
-This griefing caused the **Great Isolation**.
+This griefing caused [The Great Isolation](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Events:-The-Great-Isolation).
 ## Location(s)
 * ⭐ [ROP Headquarters](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-ROP-Headquarters)
 ## Base Victims(s)
