@@ -17,6 +17,9 @@ Noname Village was the **largest** and **most populated** village in the Minecra
 * rougex1
 * SireZesiphyr
 
+## Location
+![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/67816af2-9c05-4e12-b32e-563b648eac0b)
+
 ## Screenshots
 ![2022-07-16_10 52 42](https://user-images.githubusercontent.com/95842176/219829034-555931fc-7244-4ad2-bc41-afc73eb893b2.png)
 ![2022-06-18_13 20 25](https://user-images.githubusercontent.com/95842176/219829041-c5117134-1274-40fa-8e6a-0c87f5d12d98.png)
