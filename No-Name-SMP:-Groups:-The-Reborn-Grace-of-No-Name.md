@@ -2,6 +2,10 @@
 The Reborn Grace of No Name (aka. "TRGoNN", "The Reborn Clan", "The Rewritten Grace of No Name", "The Grace of No Name Clan") is a Generation III group in [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP).
 This group is a reformed version of [The ROP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-Republic-of-Pro's) after the [Great ROPHQ Grief](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-Great-ROPHQ-Grief).
 
+## Known Villages
+* Ever Frosting Village
+* No Name's Grace
+
 ## Known Members (Minecraft Usernames)
 * ⭐ Menlovr
 * PizzaBurgz
