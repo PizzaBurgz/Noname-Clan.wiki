@@ -1,4 +1,6 @@
 # Ever Frosting Village
+This village is under the rule of [The Reborn Grace of No Name](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-The-Reborn-Grace-of-No-Name)
+
 Village Status: `Abandoned`
 
 Village Coordinates: `x: -61109 z: 53639`
