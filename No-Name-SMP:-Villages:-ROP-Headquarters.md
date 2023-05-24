@@ -7,8 +7,6 @@ ROP Headquarters is a Generation III starter village in [No Name SMP](https://gi
 
 ROP Headquarters is the first village of Generation III.
 
-![2023-02-11_22 04 27](https://user-images.githubusercontent.com/95842176/228760955-48cb732c-29e5-4975-9bf0-c65a793b4693.png)
-
 ## Known Residents (Minecraft Usernames)
 * ⭐ Menlovr
 * ⭐ Creepertextur
@@ -16,3 +14,9 @@ ROP Headquarters is the first village of Generation III.
 * CrocoCrunch
 * Envixity01
 * Bread
+
+## Location
+![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/a4b4a76d-a839-4bb1-b869-18c77b76a970)
+
+## Screenshots
+![2023-02-11_22 04 27](https://user-images.githubusercontent.com/95842176/228760955-48cb732c-29e5-4975-9bf0-c65a793b4693.png)
