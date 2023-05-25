@@ -14,3 +14,11 @@ Even more members moved in this village after [Ever Frosting Village](https://gi
 * Envixity01
 * Creepertextur
 * SireZesiphyr
+
+## Location
+Location is confidential.
+
+## Screenshots
+![2023-05-25_18 34 25](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/b48e2659-25d0-4ec5-b0c7-82df6acd5d5a)
+![2023-05-25_18 34 37](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/755f32b1-0411-4efc-961c-2a7a2478bec2)
+![2023-05-25_18 34 54](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/33a30bad-88b6-4dd4-a269-3ed5e4460c8a)
