@@ -8,6 +8,7 @@ This group is a reformed version of [The ROP](https://github.com/PizzaBurgz/Nona
 
 ## Known Members (Minecraft Usernames)
 * ⭐ Menlovr
+* Creepertextur
 * PizzaBurgz
 * Envixity01
 * SireZesiphyr
