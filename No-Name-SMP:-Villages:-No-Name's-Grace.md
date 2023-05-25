@@ -10,7 +10,7 @@ Even more members moved in this village after [Ever Frosting Village](https://gi
 
 ## Known Residents (Minecraft Usernames)
 * ⭐ Menlovr (Formerly a resident)
-* ⭐ PizzaBurgz (Appointed by Menlovr, Current)
+* ⭐ PizzaBurgz (Appointed by Menlovr, Elected, Current)
 * Envixity01
 * Creepertextur
 * SireZesiphyr
