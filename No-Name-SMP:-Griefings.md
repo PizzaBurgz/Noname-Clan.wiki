@@ -3,7 +3,7 @@ Griefings are mass destructions that have happened to player bases caused by oth
 
 All griefings are done **intentionally**.
 
-These events usually end up with a war or a straight up **ban** if the scale of destruction is way too large.
+These events usually end up with a war.
 ## Griefing Classes
 ### Griefing Class D
 * Stolen property
