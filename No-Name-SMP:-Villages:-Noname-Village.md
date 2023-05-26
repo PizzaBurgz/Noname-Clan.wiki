@@ -1,4 +1,5 @@
 # Noname Village
+This village is under the rule of [The L.A.W.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-The-L.A.W.)
 Village Status: `Ruins`
 
 Noname Village (Not to be confused with No Name SMP) is a Generation II starter village in [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP) with rend0nut as the mayor.
