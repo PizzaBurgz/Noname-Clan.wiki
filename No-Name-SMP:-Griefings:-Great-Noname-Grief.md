@@ -6,7 +6,6 @@
   * Stolen property
   * Pets dead
   * Titanic irreparable destruction that will take a long time to recover
-  * Ban is guaranteed
 ## Location(s)
 * ⭐ [Noname Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Noname-Village)
 * Musk Reef (Bread's Island)
