@@ -1,6 +1,6 @@
 # The L.A.W.
 
-The L.A.W. is a top secret Generation II group existing in [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP).
+The L.A.W. is a Generation II group existing in [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP).
 
 It stands for:
 
@@ -11,7 +11,19 @@ A - Abiding
 W - Warmongers
 
 
-The goal of The L.A.W. is to "punish" rule breakers and people who enforce misconduct.
+The goal of The L.A.W. was to "punish" rule breakers and people who enforce misconduct.
+
+The hidden goal was to wage war as much as possible. As such, the L.A.W. had many enemies.
+
+## Known Villages
+* ⭐ L.A.W. Headquarters
+* [Noname Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Noname-Village)
+
+## Known Members (Minecraft Usernames)
+* ⭐ PizzaBurgz
+* rend0nut
+* EPIC
+* Dufu_
 
 ## Diplomatic Relations
 ### Allies
