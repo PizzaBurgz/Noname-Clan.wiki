@@ -14,6 +14,7 @@ Even more members moved in this village after [Ever Frosting Village](https://gi
 * Envixity01
 * Creepertextur
 * SireZesiphyr
+* EPIC
 
 ## Location
 Location is confidential.
