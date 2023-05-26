@@ -24,10 +24,11 @@ The hidden goal was to wage war as much as possible. As such, the L.A.W. had man
 * rend0nut
 * EPIC
 * Dufu_
+* Bread
 
 ## Diplomatic Relations
 ### Allies
 * None
 ### Enemies
-* [Holy Ottoman Empire](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-Holy-Ottoman-Empire)
+* ⭐ [Holy Ottoman Empire](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-Holy-Ottoman-Empire)
 * [Lots of Loot](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-L.O.L.)
