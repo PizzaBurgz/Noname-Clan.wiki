@@ -7,4 +7,4 @@ The Betasavannaian Mangrove Colony is a Generation II village-colony in [No Name
 * None
 
 ## Location
-* Twin Wheat Swamps
+* [Twin Wheat Swamps](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Twin-Wheat-Swamps)
