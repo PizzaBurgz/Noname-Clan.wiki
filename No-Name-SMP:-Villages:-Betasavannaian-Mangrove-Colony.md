@@ -7,4 +7,4 @@ The Betasavannaian Mangrove Colony is a Generation II village-colony in [No Name
 * None
 
 ## Location
-* Unknown
+* Twin Wheat Swamps
