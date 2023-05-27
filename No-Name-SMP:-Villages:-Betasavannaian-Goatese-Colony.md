@@ -7,4 +7,4 @@ The Betasavannaian Goatese Colony is a Generation II village-colony in [No Name 
 * None
 
 ## Location
-* Goatese Mountain Range
+* [Goatese Mountain Range](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Goatese-Mountain-Range)
