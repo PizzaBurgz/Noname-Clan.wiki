@@ -15,6 +15,7 @@
   * [Villages](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages)
     * [I: Cheat House](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Cheat-House)
     * [II: Noname Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Noname-Village)
+    * [II: Musk Reef](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Musk-Reef)
     * [II: Kit's Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Kit's-Village)
     * [III: ROP Headquarters](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-ROP-Headquarters)
     * [III: Ever Frosting Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Ever-Frosting-Village)
