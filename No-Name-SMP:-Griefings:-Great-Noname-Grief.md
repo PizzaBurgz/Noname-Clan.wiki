@@ -8,7 +8,7 @@
   * Titanic irreparable destruction that will take a long time to recover
 ## Location(s)
 * ⭐ [Noname Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Noname-Village)
-* Musk Reef (Bread's Island)
+* [Musk Reef](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Musk-Reef)
 ## Base Victims(s)
 * ⭐ rend0nut
 * PizzaBurgz
