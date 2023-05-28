@@ -41,3 +41,4 @@
     * [II: Twin Wheat Swamps](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Twin-Wheat-Swamps)
     * [III: Gammaforestia](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Gammaforestia)
     * [III: Everfroster Peninsula](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Everfroster-Peninsula)
+    * [III: Valley of Epic](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Valley-of-Epic)
