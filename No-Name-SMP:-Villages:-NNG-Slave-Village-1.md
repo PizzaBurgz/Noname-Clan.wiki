@@ -3,7 +3,7 @@ This village is under the rule of [The Reborn Grace of No Name](https://github.c
 
 Village Coordinates: `x: -65255 z: 53011`
 
-NNG Slave Village (aka. NNGSV-1) is an unpopulated, subjugated village.
+NNG Slave Village 1 (aka. NNGSV-1) is an unpopulated, subjugated village.
 
 ## Known Residents (Minecraft Usernames)
 * None
