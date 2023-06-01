@@ -5,6 +5,8 @@ This group is a reformed version of [The ROP](https://github.com/PizzaBurgz/Nona
 ## Known Villages
 * [Ever Frosting Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Ever-Frosting-Village)
 * [No Name's Grace](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-No-Name's-Grace)
+* ⚔️ [NNGSV-1](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-NNG-Slave-Village-1)
+* ⚔️ [NNGSV-2](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Arson)
 
 ## Known Members (Minecraft Usernames)
 * ⭐ Menlovr
