@@ -3,7 +3,7 @@ This village is under the rule of [The Reborn Grace of No Name](https://github.c
 
 Village Coordinates: `x: -65021 z: 52279`
 
-Arson is an unpopulated, subjugated village.
+Arson (aka. NNG Slave Village 2, NNGSV-2) is an unpopulated, subjugated village.
 
 ## Known Residents (Minecraft Usernames)
 * None
