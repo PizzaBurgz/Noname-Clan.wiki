@@ -2,7 +2,7 @@
 The Republic of Pro's (aka. ROP) is a Generation III group in [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP).
 
 ## Known Villages
-* [ROPHQ](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-ROP-Headquarters)
+* ⭐ [ROPHQ](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-ROP-Headquarters)
 
 ## Known Members (Minecraft Usernames)
 * ⭐ Creepertextur
