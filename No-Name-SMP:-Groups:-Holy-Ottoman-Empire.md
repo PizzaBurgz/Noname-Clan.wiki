@@ -16,4 +16,4 @@ The Holy Ottoman Empire or HOE is a Generation II group in [No Name SMP](https:/
 ### Allies
 * None
 ### Enemies
-* [The L.A.W.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-The-L.A.W.)
+* ⭐ [The L.A.W.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-The-L.A.W.)
