@@ -26,4 +26,4 @@ These events usually end up with a war.
 ### Griefing Class *
 * Result of an ongoing war/battle
 ## About Bans
-Bans are guaranteed if everyone agrees to it.
+Bans are guaranteed if a majority agrees to it.
