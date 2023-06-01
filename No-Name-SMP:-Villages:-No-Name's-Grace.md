@@ -15,6 +15,7 @@ Even more members moved in this village after [Ever Frosting Village](https://gi
 * Creepertextur
 * SireZesiphyr
 * EPIC
+* WYscarl3th
 
 ## Location
 ![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/3f4e68df-3d0e-4cd0-ae50-4dc4916640f2)
