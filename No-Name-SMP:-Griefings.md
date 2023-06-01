@@ -25,6 +25,5 @@ These events usually end up with a war.
 * Multiple bases are involved
 ### Griefing Class *
 * Result of an ongoing war/battle
-* May void ban guarantee
 ## About Bans
-Bans are guaranteed if the victims make more than 20% of the total player base.
+Bans are guaranteed if everyone agrees to it.
