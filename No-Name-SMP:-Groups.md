@@ -9,4 +9,4 @@ See the sidebar for a list of existing documented Groups.
 
 ## Villages Legend
 * ⭐ = Capital Village
-* ⚔️ = Subjugated/Slave Village
+* ⚔️ = Subjugated/Slave/Colony Village
