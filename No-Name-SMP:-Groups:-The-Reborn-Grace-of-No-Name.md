@@ -15,3 +15,9 @@ This group is a reformed version of [The ROP](https://github.com/PizzaBurgz/Nona
 * PizzaBurgz
 * Envixity01
 * SireZesiphyr
+
+## Diplomatic Relations
+### Allies
+* None
+### Enemies
+* None
