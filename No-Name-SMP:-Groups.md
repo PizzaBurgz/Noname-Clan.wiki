@@ -1,8 +1,12 @@
 # Groups
-Groups or Nonamian Groups are organizations with a leader and a goal.
+Groups are organizations with a leader and a goal.
 
 See the sidebar for a list of existing documented Groups.
 
+## Members Legend
+* ⭐ = Leader(s)
+* ❔ = Unsure
+
 ## Villages Legend
-* ⭐ = Capital
-* ⚔️ = Subjugated
+* ⭐ = Capital Village
+* ⚔️ = Subjugated/Slave Village
