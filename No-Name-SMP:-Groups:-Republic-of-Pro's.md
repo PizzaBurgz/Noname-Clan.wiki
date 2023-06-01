@@ -11,3 +11,9 @@ The Republic of Pro's (aka. ROP) is a Generation III group in [No Name SMP](http
 * Envixity01
 * PizzaBurgz
 * ❔ EPIC
+
+## Diplomatic Relations
+### Allies
+* None
+### Enemies
+* None
