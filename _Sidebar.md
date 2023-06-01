@@ -23,6 +23,7 @@
     * [III: Ever Frosting Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Ever-Frosting-Village)
     * [III: Wandering Camp](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Wandering-Camp)
     * [III: No Name's Grace](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-No-Name's-Grace)
+    * [III: Arson](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Arson)
   * [Griefings](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings)
     * [II: The Musk Reef Heist](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-The-Musk-Reef-Heist)
     * [II: Great Noname Grief](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-Great-Noname-Grief)
