@@ -16,4 +16,4 @@ The Republic of Pro's (aka. ROP) is a Generation III group in [No Name SMP](http
 ### Allies
 * None
 ### Enemies
-* None
+* ⭐ [Lots of Loot](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-L.O.L.)
