@@ -29,6 +29,7 @@
     * [II: The Musk Reef Heist](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-The-Musk-Reef-Heist)
     * [II: Great Noname Grief](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-Great-Noname-Grief)
     * [III: Great ROPHQ Grief](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-Great-ROPHQ-Grief)
+    * [III: Great Graceful Grief](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-Great-Graceful-Grief)
   * Spawns
     * [I: Point Alpha](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Point-Alpha)
     * [II: Point Beta](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Point-Beta)
