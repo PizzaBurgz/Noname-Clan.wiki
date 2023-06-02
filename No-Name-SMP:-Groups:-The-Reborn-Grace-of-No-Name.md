@@ -20,4 +20,4 @@ This group is a reformed version of [The ROP](https://github.com/PizzaBurgz/Nona
 ### Allies
 * None
 ### Enemies
-* None
+* ⭐ [Lots of Loot](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-L.O.L.)
