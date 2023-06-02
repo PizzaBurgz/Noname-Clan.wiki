@@ -10,4 +10,6 @@ The goal of L.O.L. is to wage war to make the Minecraft Server alive again by us
 ### Allies
 * None
 ### Enemies
-* ⭐ [The L.A.W.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-The-L.A.W.)
+* ⭐ [(II) The L.A.W.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-The-L.A.W.)
+* ⭐ [(III) Republic of Pro's](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-Republic-of-Pro's)
+* ⭐ [(III) The Reborn Grace of No Name](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-The-Reborn-Grace-of-No-Name)
