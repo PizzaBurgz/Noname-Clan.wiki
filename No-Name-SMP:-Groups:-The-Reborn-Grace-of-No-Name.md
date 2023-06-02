@@ -8,6 +8,7 @@ This group is a reformed version of [The ROP](https://github.com/PizzaBurgz/Nona
 * [No Name's Grace](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-No-Name's-Grace)
 * ⚔️ [NNGSV-1](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-NNG-Slave-Village-1)
 * ⚔️ [NNGSV-2](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Arson)
+* ⚔️ [NNGSV-3](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-NNG-Slave-Village-3)
 
 ## Known Members (Minecraft Usernames)
 * ⭐ Menlovr
