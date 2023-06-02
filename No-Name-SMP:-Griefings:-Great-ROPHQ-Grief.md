@@ -19,6 +19,7 @@ This griefing caused [The Great Isolation](https://github.com/PizzaBurgz/Noname-
 * Envixity01
 * Bread
 ## Involved Player(s)
-* ⭐ EPIC
-* Dufu_
+* ⭐ [L.O.L.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-L.O.L.#lol-iii)
+    * ⭐ EPIC
+    * Dufu_
 * ❔ Creepertextur
