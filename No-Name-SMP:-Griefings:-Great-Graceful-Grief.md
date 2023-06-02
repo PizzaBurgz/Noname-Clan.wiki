@@ -19,6 +19,6 @@
 * ❔ EPIC
 * ❔ Dufu_
 ## Involved Player(s)
-* ⭐ [L.O.L.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-L.O.L.)
+* ⭐ [L.O.L.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-L.O.L.#lol-iii)
     * ⭐ Dufu_
     * EPIC
