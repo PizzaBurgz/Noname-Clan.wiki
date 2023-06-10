@@ -19,6 +19,7 @@ The goal of L.O.L. is to have fun and do anything you want :)
 ## Known Members (Minecraft Usernames)
 * ⭐ Dufu_
 * EPIC
+* WYscarl3th
 
 ## Diplomatic Relations
 ### Allies
