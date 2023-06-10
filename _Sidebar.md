@@ -27,6 +27,7 @@
     * [III: NNGSV-1](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-NNG-Slave-Village-1)
     * [III: NNGSV-2](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Arson)
     * [III: NNGSV-3](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-NNG-Slave-Village-3)
+    * [III: Point Nemo](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Point-Nemo)
   * [Griefings](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings)
     * [II: The Musk Reef Heist](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-The-Musk-Reef-Heist)
     * [II: Great Noname Grief](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-Great-Noname-Grief)
