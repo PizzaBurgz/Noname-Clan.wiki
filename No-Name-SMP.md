@@ -3,14 +3,18 @@ The No Name SMP _(aka. No Name, Noname, TKOSMS)_ is a [Minecraft](https://en.wik
 
 ## Rebirths
 * Generation I
+    * Main version is 1.18.x
     * The server was named as: "The Kingdom of Stars Minecraft Server"
     * Only 5 known whitelisted people
     * Started on January 3, 2022
 * Generation II
+    * Main version is 1.19.x
     * The server has been renamed to: "No Name SMP"
     * By the end, there has been 23 known whitelisted people
-    * Started on around July 25, 2022
+    * Started on ~July 25, 2022
 * Generation III
+    * Main version is 1.20.x
+    * 25 known whitelisted people
     * Started on ~January 2023
 
 ## General Info
