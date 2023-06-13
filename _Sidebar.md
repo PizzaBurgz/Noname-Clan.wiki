@@ -19,6 +19,7 @@
     * [II: Musk Reef](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Musk-Reef)
     * [II: Betasavannaian Goatese Colony](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Betasavannaian-Goatese-Colony)
     * [II: Betasavannaian Mangrove Colony](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Betasavannaian-Mangrove-Colony)
+    * [II: LAW Headquarters](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-LAW-Headquarters)
     * [II: Kit's Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Kit's-Village)
     * [III: ROP Headquarters](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-ROP-Headquarters)
     * [III: Ever Frosting Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Ever-Frosting-Village)
