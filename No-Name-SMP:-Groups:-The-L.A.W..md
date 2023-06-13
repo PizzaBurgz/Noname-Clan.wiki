@@ -18,8 +18,8 @@ The hidden goal was to wage war as much as possible. As such, the L.A.W. had man
 ## Known Villages
 * ⭐ [LAWHQ](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-LAW-Headquarters)
 * [Noname Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Noname-Village)
-* ⚔️ [Betasavannaian Goatese Colony](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Betasavannaian-Goatese-Colony)
-* ⚔️ [Betasavannaian Mangrove Colony](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Betasavannaian-Mangrove-Colony)
+    * ⚔️ [Betasavannaian Goatese Colony](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Betasavannaian-Goatese-Colony)
+    * ⚔️ [Betasavannaian Mangrove Colony](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Betasavannaian-Mangrove-Colony)
 
 ## Known Members (Minecraft Usernames)
 * ⭐ PizzaBurgz
