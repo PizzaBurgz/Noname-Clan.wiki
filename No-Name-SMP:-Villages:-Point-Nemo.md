@@ -16,3 +16,6 @@ Point Nemo was founded right after [NNG's Annihilation](https://github.com/Pizza
 
 ## Location
 (location is confidential)
+
+## Official Banner
+![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/187f359f-32db-4487-b88a-a7c3b8763528)
