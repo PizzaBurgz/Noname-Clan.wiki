@@ -19,7 +19,7 @@ The No Name SMP _(aka. No Name, Noname, TKOSMS)_ is a [Minecraft](https://en.wik
 
 ## General Info
 * Minecraft Server IP Adress: `NONAMECLAN.aternos.me:17537`
-* Current Version: `1.20.0`
+* Current Version: `1.20.1`
 * Survival World Seed: `-7782769035403310805`
 * Survival World Type: `Large Biomes`
 * [Click here for more information](https://discord.com/channels/1005667501885104198/1049260582810951730/1049264099026018334)
