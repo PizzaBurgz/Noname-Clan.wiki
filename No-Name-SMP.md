@@ -2,6 +2,9 @@
 The No Name SMP _(aka. No Name, Noname, TKOSMS)_ is a [Minecraft](https://en.wikipedia.org/wiki/Minecraft) Java Edition Private Server operated by PizzaBurgz and rend0nut hosted on [Aternos](https://aternos.org) with both a survival and creative experience. As of 08/12/2022, there are about 20+ players currently whitelisted.
 
 ## Rebirths
+* Generation 0
+    * Main version is 1.17.x
+    * Server was hosted on [minehut.com](https://minehut.com/)
 * Generation I
     * Main version is 1.18.x
     * The server was named as: "The Kingdom of Stars Minecraft Server"
