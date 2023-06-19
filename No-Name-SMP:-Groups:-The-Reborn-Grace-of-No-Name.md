@@ -13,6 +13,11 @@ This group is a reformed version of [The ROP](https://github.com/PizzaBurgz/Nona
     * ⚔️ [PNNMSV-1]()
     * ⚔️ [PNNMSV-2]()
     * ⚔️ [PNNMSV-3]()
+    * ⚔️ [PNNMSV-4]()
+    * ⚔️ [PNNMSV-5]()
+    * ⚔️ [PNNMSV-6]()
+    * ⚔️ [PNNMSV-7]()
+    * ⚔️ [PNNMSV-8]()
 
 ## Known Members (Minecraft Usernames)
 * ⭐ Menlovr
