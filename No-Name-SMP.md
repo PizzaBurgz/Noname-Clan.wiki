@@ -1,5 +1,5 @@
 # No Name SMP
-The No Name SMP _(aka. No Name, Noname, TKOSMS)_ is a [Minecraft](https://en.wikipedia.org/wiki/Minecraft) Java Edition Private Server operated by PizzaBurgz and rend0nut hosted on PizzaBurgz's Laptop with both a survival and creative experience. As of 08/12/2022, there are about 20+ players currently whitelisted.
+The No Name SMP _(aka. No Name, Noname, TKOSMS)_ is a [Minecraft](https://en.wikipedia.org/wiki/Minecraft) Java Edition Private Server operated by PizzaBurgz and rend0nut hosted on PizzaBurgz's Laptop with both a survival and creative experience.
 
 ## Rebirths
 * Generation 0
