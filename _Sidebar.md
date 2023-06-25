@@ -35,6 +35,7 @@
     * [III: Great ROPHQ Grief](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-Great-ROPHQ-Grief)
     * [III: Great Graceful Grief](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-Great-Graceful-Grief)
   * Spawns
+    * [0: Point Omega](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Point-Omega)
     * [I: Point Alpha](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Point-Alpha)
     * [II: Point Beta](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Point-Beta)
     * [III: Point Gamma](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Point-Gamma)
