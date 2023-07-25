@@ -13,6 +13,7 @@ Point Nemo was founded right after [NNG's Annihilation](https://github.com/Pizza
 * ⭐ PizzaBurgz
 * Kairi_jch
 * Bread
+* Envixity01
 
 ## Location
 (location is confidential)
