@@ -4,6 +4,7 @@ This village is under the rule of [The Reborn Grace of No Name](https://github.c
 Village Coordinates: `x: -100048 z: 65440`
 
 PNNM Slave Village 1 (aka. PNNMSV-1) is an unpopulated, subjugated village.
+
 It has the nickname of "frost slave vilaj".
 
 ## Known Residents (Minecraft Usernames)
