@@ -12,3 +12,4 @@ Wandering Camp is a Generation III starter village in [No Name SMP](https://gith
 
 ## Location
 ![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/0d6903db-5fa5-4607-97f1-65c73be621bc)
+![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/83a3c265-2dfc-4da9-b8df-3fe360a096ba)
