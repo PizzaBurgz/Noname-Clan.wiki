@@ -10,6 +10,7 @@ NNG Slave Village 3 (aka. NNGSV-3) is an unpopulated, subjugated village.
 
 ## Location
 ![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/e6dea54d-aab5-4819-81a4-52b9afa65783)
+![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/ec67f0c7-2beb-4826-a243-3413488fe59f)
 
 ## Screenshots
 ![2023-06-02_13 06 44](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/8bdb3098-2994-4b62-8e6c-c7b1a83a2b2e)
