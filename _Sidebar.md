@@ -37,7 +37,7 @@
     * [III: PNNMSV-6 "slave vilaj desert 4"](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-PNNM-Slave-Village-6)
     * [III: PNNMSV-7 "slave vilaj desert 5"](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-PNNM-Slave-Village-7)
     * [III: PNNMSV-8 "cherry slave village"](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-PNNM-Slave-Village-8)
-    * [III: PNNMSV-9 "slave vilaj"](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-PNNM-Slave-Village-9)
+    * [III: PNNMSV-9](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-PNNM-Slave-Village-9)
     * [III: Nemoian Jungle Outpost](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Nemoian-Jungle-Outpost)
     * [III: Nemoian Warm Ocean Outpost](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Nemoian-Warm-Ocean-Outpost)
   * [Griefings](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings)
