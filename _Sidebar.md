@@ -29,7 +29,7 @@
     * [III: NNGSV-2 "Arson"](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Arson)
     * [III: NNGSV-3](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-NNG-Slave-Village-3)
     * [III: Point Nemo](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Point-Nemo)
-    * [III: PNNMSV-1](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-PNNM-Slave-Village-1)
+    * [III: PNNMSV-1 "frost slave vilaj"](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-PNNM-Slave-Village-1)
     * [III: PNNMSV-2](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-PNNM-Slave-Village-2)
     * [III: PNNMSV-3](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-PNNM-Slave-Village-3)
     * [III: PNNMSV-4](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-PNNM-Slave-Village-4)
