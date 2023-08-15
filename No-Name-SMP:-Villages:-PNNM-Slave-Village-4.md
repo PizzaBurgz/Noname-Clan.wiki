@@ -1,7 +1,7 @@
 # PNNM Slave Village 4
 This village is under the rule of [The Reborn Grace of No Name](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-The-Reborn-Grace-of-No-Name)
 
-Village Coordinates: `x: -103,632 z: 52,048`
+Village Coordinates: `x: -103,152 z: 51,808`
 
 PNNM Slave Village 4 (aka. PNNMSV-4) is an unpopulated, subjugated village.
 
