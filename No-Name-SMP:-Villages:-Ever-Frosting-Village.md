@@ -16,6 +16,7 @@ This village was founded after the [Great ROPHQ Grief](https://github.com/PizzaB
 
 ## Location
 ![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/37bc3ac1-c37c-4bf0-aec9-8d7a7188ccba)
+![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/99fe9fbe-4521-4e70-b96f-df9d40d1fcd0)
 
 ## Screenshots
 ![2023-02-17_11 42 59](https://user-images.githubusercontent.com/95842176/228756473-d7f4df30-c4f2-401b-90f3-9084a1796b3c.png)
