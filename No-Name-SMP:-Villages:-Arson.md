@@ -5,6 +5,8 @@ Village Coordinates: `x: -65021 z: 52279`
 
 Arson (aka. NNG Slave Village 2, NNGSV-2) is an unpopulated, subjugated village.
 
+The village got its name because it went on fire.
+
 ## Known Residents (Minecraft Usernames)
 * None
 
