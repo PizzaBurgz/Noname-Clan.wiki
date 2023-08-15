@@ -18,8 +18,6 @@ These events usually end up with a war.
 * Stolen property
 * Pets dead
 * Titanic irreparable destruction that will take a long time to recover
-### Griefing Class S
-* Complete destruction of one's property in which there will be no evidence of it left around as if it didn't exist at all
 ## Griefing Class Suffixes
 ### Griefing Class +
 * Multiple bases are involved
