@@ -5,6 +5,8 @@ Village Coordinates: `x: -69488 z: 51840`
 
 NNG Slave Village 3 (aka. NNGSV-3) is an unpopulated, subjugated village.
 
+This village is related to the [Great Graceful Grief](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Griefings:-Great-Graceful-Grief) because this is the escape point for [L.O.L.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-L.O.L.#lol-iii) where EPIC was chased by Envixity01 (and died) after griefing [No Name's Grace](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-No-Name's-Grace)
+
 ## Known Residents (Minecraft Usernames)
 * None
 
