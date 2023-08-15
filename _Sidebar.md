@@ -17,6 +17,7 @@
     * [I: Cheat House](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Cheat-House)
     * [II: Noname Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Noname-Village)
         * [II: Musk Reef](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Musk-Reef)
+        * [II: Scar's House](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Scar's-House)
         * [II: Betasavannaian Goatese Colony](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Betasavannaian-Goatese-Colony)
         * [II: Betasavannaian Mangrove Colony](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Betasavannaian-Mangrove-Colony)
     * [II: LAW Headquarters](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-LAW-Headquarters)
