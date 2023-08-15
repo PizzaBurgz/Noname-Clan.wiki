@@ -11,4 +11,4 @@ It has the nickname of "slave vilaj desert 1".
 * None
 
 ## Location
-![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/69a18901-6e92-431a-b188-6c463c9d52ef)
+![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/ee12ef71-71c7-48bc-8f2e-afc3682eb030)
