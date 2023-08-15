@@ -10,6 +10,7 @@ Arson (aka. NNG Slave Village 2, NNGSV-2) is an unpopulated, subjugated village.
 
 ## Location
 ![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/e35edecc-11cc-4528-bc9e-fa1692b724ae)
+![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/a8b2196d-a290-4511-bcd5-518dd5ec165c)
 
 ## Screenshots
 ![2023-06-01_11 41 59](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/35db9180-5a81-43aa-b06b-ef51f99c9b19)
