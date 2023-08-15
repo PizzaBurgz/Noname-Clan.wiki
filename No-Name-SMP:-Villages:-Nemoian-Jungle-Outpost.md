@@ -1,0 +1,1 @@
+![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/31bb883d-bb46-487d-adee-000b3807f558)
