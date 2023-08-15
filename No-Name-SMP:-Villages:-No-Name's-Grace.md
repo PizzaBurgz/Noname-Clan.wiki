@@ -20,6 +20,7 @@ Even more members moved in this village after [Ever Frosting Village](https://gi
 
 ## Location
 ![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/3f4e68df-3d0e-4cd0-ae50-4dc4916640f2)
+![image](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/c69e0104-0aec-4f10-a1ee-c0e861680368)
 
 ## Screenshots
 ![2023-05-25_18 34 25](https://github.com/PizzaBurgz/Noname-Clan/assets/95842176/b48e2659-25d0-4ec5-b0c7-82df6acd5d5a)
