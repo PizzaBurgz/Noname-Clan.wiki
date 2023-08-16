@@ -13,6 +13,7 @@
     * [III: Republic of Pro's](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-Republic-of-Pro's)
     * [III: TRGoNN](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-The-Reborn-Grace-of-No-Name)
     * [III: L.O.L.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-L.O.L.#lol-iii)
+    * [III: COTBM](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-COTBM)
   * [Villages](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages)
     * [I: Cheat House](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Cheat-House)
     * [II: Noname Village](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Villages:-Noname-Village)
