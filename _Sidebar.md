@@ -63,3 +63,5 @@
     * [III: Gammaforestia](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Gammaforestia)
     * [III: Everfroster Peninsula](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Everfroster-Peninsula)
     * [III: Valley of Epic](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Regions:-Valley-of-Epic)
+  * Entities
+    * [III: Ghost of Nemo](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Entities:-Ghost-of-Nemo)
