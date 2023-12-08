@@ -16,7 +16,7 @@ The No Name SMP _(aka. No Name, Noname, TKOSMS)_ is a [Minecraft](https://en.wik
     * Main version is 1.19.x
     * The server has been renamed to: "No Name SMP"
     * 23 known whitelisted people
-    * Started on ~July 25, 2022
+    * Started on July 12, 2022
 * Generation III
     * Main version is 1.20.x
     * The server has been renamed to: "NNMS" or "No Name Minecraft Server" or "No Name"
