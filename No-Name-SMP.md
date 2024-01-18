@@ -4,11 +4,12 @@ The No Name SMP _(aka. No Name, Noname, TKOSMS)_ is a [Minecraft](https://en.wik
 ## Rebirths
 * Generation 0
     * Main version is 1.17.x
-    * The server was named as: "The Kingdom of Stars Minecraft Server"
+    * The server was named as: "Marmalad"
     * 4 known whitelisted people
     * Server was hosted on [minehut.com](https://minehut.com/)
 * Generation I
     * Main version is 1.18.x
+    * The server was named as: "The Kingdom of Stars Minecraft Server"
     * 5 known whitelisted people
     * Started on January 3, 2022
     * Server was hosted on [aternos.org](https://aternos.org/)
