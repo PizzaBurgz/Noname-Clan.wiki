@@ -24,6 +24,9 @@ The No Name SMP _(aka. No Name, Noname, TKOSMS)_ is a [Minecraft](https://en.wik
     * 26 known whitelisted people
     * Started on ~January 2023
     * Server was hosted on PizzaBurgz's Computer
+* Generation IV
+    * Main version is 1.20.x
+    * Started on ~January 2023
 
 ## General Info
 * Survival World Seed: `-7782769035403310805`
