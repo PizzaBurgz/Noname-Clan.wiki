@@ -52,6 +52,7 @@
     * [I: Point Alpha](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Point-Alpha)
     * [II: Point Beta](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Point-Beta)
     * [III: Point Gamma](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Point-Gamma)
+    * [IV: Point Delta](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Point-Delta)
   * Events
     * [II: HHS1](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Events:-Head-Hunt-Season-I)
     * [III: The Great Isolation](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Events:-The-Great-Isolation)
