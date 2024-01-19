@@ -4,8 +4,8 @@
 * [GatorAde](https://github.com/PizzaBurgz/Noname-Clan/wiki/GatorAde)
   * [Nonamian Credit System](https://github.com/PizzaBurgz/Noname-Clan/wiki/GatorAde:-Nonamian-Credit-System)
     * [The Heist Wars](https://github.com/PizzaBurgz/Noname-Clan/wiki/GatorAde:-Nonamian-Credit-System:-The-Heist-Wars)
-## No Name SMP
-* [No Name SMP](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP)
+## No Name Minecraft Server
+* [No Name Minecraft Server](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP)
   * [Groups](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups)
     * [II: Holy Ottoman Empire](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-Holy-Ottoman-Empire)
     * [II: The L.A.W.](https://github.com/PizzaBurgz/Noname-Clan/wiki/No-Name-SMP:-Groups:-The-L.A.W.)
