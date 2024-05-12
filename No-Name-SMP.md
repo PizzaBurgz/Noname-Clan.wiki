@@ -26,4 +26,4 @@ The No Name Minecraft Server _(aka. No Name, Noname, TKOSMS, No Name SMP)_ is a 
     * Server was hosted on PizzaBurgz's Computer
 * Generation IV
     * Main version is 1.20.x
-    * Started on ~January 2023
+    * Started on ~January 2024
